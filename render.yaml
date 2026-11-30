@@ -1,0 +1,23 @@
+services:
+  - type: web
+    # The service name becomes the public URL (<name>.onrender.com) and must be globally unique.
+    # If Render says it is taken, rename it here AND update BETTER_AUTH_URL / CLIENT_URL below.
+    name: playwrigt-app
+    runtime: node
+    plan: free
+    region: oregon
+    buildCommand: npm install && npm run build
+    # Migrations run on every start; they are idempotent (CREATE TABLE IF NOT EXISTS).
+    startCommand: npm run migrate && npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      - key: DATABASE_URL
+        sync: false
+      - key: BETTER_AUTH_SECRET
+        sync: false
+      - key: BETTER_AUTH_URL
+        value: https://playwrigt-app.onrender.com
+      - key: CLIENT_URL
+        value: https://playwrigt-app.onrender.com

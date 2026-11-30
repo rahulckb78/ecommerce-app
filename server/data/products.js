@@ -1,0 +1,16 @@
+export const products = [
+  { id: 'p-headphones-anc', name: 'Aurora ANC Headphones', category: 'Audio', emoji: '🎧', price: 149.0, rating: 4.6, stock: 40, description: 'Over-ear Bluetooth headphones with active noise cancelling and 35 hours of battery life.' },
+  { id: 'p-earbuds', name: 'Pulse True Wireless Earbuds', category: 'Audio', emoji: '🎵', price: 79.0, rating: 4.3, stock: 75, description: 'Compact earbuds with a pocketable charging case and IPX4 sweat resistance.' },
+  { id: 'p-speaker', name: 'Boomer Mini Speaker', category: 'Audio', emoji: '🔊', price: 49.5, rating: 4.4, stock: 60, description: 'Waterproof portable speaker with punchy bass and 12 hours of playtime.' },
+  { id: 'p-keyboard', name: 'Tactile 75 Mechanical Keyboard', category: 'Computing', emoji: '⌨️', price: 99.0, rating: 4.7, stock: 35, description: 'Hot-swappable 75% keyboard with gasket mount and a PBT keycap set.' },
+  { id: 'p-mouse', name: 'Glide Wireless Mouse', category: 'Computing', emoji: '🖱️', price: 39.99, rating: 4.2, stock: 90, description: 'Ergonomic silent-click mouse with USB-C charging and three device slots.' },
+  { id: 'p-monitor', name: 'Vista 27" 4K Monitor', category: 'Computing', emoji: '🖥️', price: 329.0, rating: 4.5, stock: 18, description: '27-inch IPS 4K display with USB-C 65W power delivery and a height-adjustable stand.' },
+  { id: 'p-ssd', name: 'Swift 1TB Portable SSD', category: 'Computing', emoji: '💾', price: 89.0, rating: 4.8, stock: 50, description: 'Pocket-sized NVMe SSD reaching 1,000 MB/s over USB-C.' },
+  { id: 'p-charger', name: 'Volt 65W GaN Charger', category: 'Accessories', emoji: '🔌', price: 34.0, rating: 4.6, stock: 120, description: 'Three-port GaN wall charger that powers a laptop and two phones at once.' },
+  { id: 'p-cable', name: 'Braided USB-C Cable 2m', category: 'Accessories', emoji: '🧵', price: 12.99, rating: 4.1, stock: 200, description: 'Durable 100W USB-C to USB-C cable with a braided jacket.' },
+  { id: 'p-powerbank', name: 'Reserve 20,000 mAh Power Bank', category: 'Accessories', emoji: '🔋', price: 54.0, rating: 4.4, stock: 45, description: 'High-capacity power bank with 45W output and a digital charge display.' },
+  { id: 'p-watch', name: 'Orbit Fitness Watch', category: 'Wearables', emoji: '⌚', price: 129.0, rating: 4.3, stock: 30, description: 'Heart-rate, GPS and sleep tracking with a 10-day battery.' },
+  { id: 'p-band', name: 'Flex Activity Band', category: 'Wearables', emoji: '📿', price: 44.0, rating: 4.0, stock: 8, description: 'Slim activity tracker with step, sleep and workout tracking.' },
+  { id: 'p-webcam', name: 'ClearView 1080p Webcam', category: 'Smart Home', emoji: '📷', price: 59.0, rating: 4.2, stock: 55, description: 'Full HD webcam with autofocus, a privacy shutter and a dual microphone.' },
+  { id: 'p-bulb', name: 'Lumen Smart Bulb 4-Pack', category: 'Smart Home', emoji: '💡', price: 28.0, rating: 4.5, stock: 0, description: 'Colour-changing Wi-Fi bulbs controlled by app or voice. Currently out of stock.' },
+]
