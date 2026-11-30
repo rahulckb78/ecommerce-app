@@ -16,7 +16,8 @@
     "seed": "node server/seed.js",
     "smoke": "node scripts/smoke.mjs",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test:e2e": "npm --prefix e2e test"
   },
   "dependencies": {
     "better-auth": "^1.7.28",

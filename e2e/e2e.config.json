@@ -1,0 +1,41 @@
+{
+  "profile": "react-express-postgres",
+  "appName": "Playwright App",
+  "appDir": "..",
+  "port": 3101,
+  "healthPath": "/api/health",
+  "db": {
+    "engine": "postgres",
+    "appEnvVar": "DATABASE_URL",
+    "appEnvFiles": [
+      ".env",
+      ".env.local",
+      ".env.production"
+    ],
+    "usersTable": "\"user\"",
+    "emailColumn": "email"
+  },
+  "env": {
+    "PORT": "{PORT}",
+    "BETTER_AUTH_URL": "{BASE_URL}",
+    "CLIENT_URL": "{BASE_URL}",
+    "BETTER_AUTH_SECRET": "e2e-only-secret-not-used-anywhere-else-0123456789"
+  },
+  "steps": [
+    {
+      "name": "build",
+      "cmd": "npm run build"
+    },
+    {
+      "name": "migrate",
+      "cmd": "npm run migrate"
+    },
+    {
+      "name": "seed",
+      "cmd": "npm run seed"
+    }
+  ],
+  "start": {
+    "cmd": "node server/index.js"
+  }
+}
