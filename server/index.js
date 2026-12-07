@@ -6,6 +6,7 @@ import { toNodeHandler } from 'better-auth/node'
 import { auth } from './auth.js'
 import { productsRouter } from './routes/products.js'
 import { ordersRouter } from './routes/orders.js'
+import { supportRouter } from './routes/support.js'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
 const distDir = join(__dirname, '..', 'dist')
@@ -23,6 +24,8 @@ app.use(express.json())
 app.get('/api/health', (req, res) => res.json({ ok: true }))
 app.use('/api/products', productsRouter)
 app.use('/api/orders', ordersRouter)
+// FAQ chatbot (Claude Agent SDK, local use only: see server/support/agent.js).
+app.use('/api/support/chat', supportRouter)
 
 // Unknown /api routes must 404 as JSON instead of falling through to the SPA's index.html.
 app.use('/api', (req, res) => res.status(404).json({ error: 'Not found' }))

@@ -20,6 +20,7 @@
     "test:e2e": "npm --prefix e2e test"
   },
   "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.3.337",
     "better-auth": "^1.7.28",
     "dotenv": "^18.0.10",
     "express": "^5.3.0",

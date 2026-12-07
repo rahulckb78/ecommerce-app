@@ -1,0 +1,1025 @@
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/Contents 12 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 11 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+5 0 obj
+<<
+/Contents 13 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 11 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+6 0 obj
+<<
+/Contents 14 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 11 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+7 0 obj
+<<
+/Contents 15 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 11 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+8 0 obj
+<<
+/Contents 16 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 11 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+9 0 obj
+<<
+/PageMode /UseNone /Pages 11 0 R /Type /Catalog
+>>
+endobj
+10 0 obj
+<<
+/Author (Playwright App) /CreationDate (D:20261207235324+05'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261207235324+05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Playwright App FAQ) /Trapped /False
+>>
+endobj
+11 0 obj
+<<
+/Count 5 /Kids [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R ] /Type /Pages
+>>
+endobj
+12 0 obj
+<<
+/Length 5324
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (Playwright App FAQ) Tj T* ET
+BT 1 0 0 1 518.9 28.34646 Tm (Page 1) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 740.8661 cm
+q
+.117647 .301961 .54902 rg
+BT 1 0 0 1 0 20 Tm /F2 24 Tf 22 TL 45.24217 0 Td (Playwright App: Frequently Asked) Tj T* 136.692 0 Td (Questions) Tj T* -181.9342 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 722.8661 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 2 Tm /F1 10 Tf 12 TL 46.62917 0 Td (Help for shoppers on our electronics store. 51 questions. Last updated December 2026.) Tj T* -46.62917 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 690.8661 cm
+q
+.117647 .301961 .54902 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Sections) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 670.8661 cm
+q
+BT 1 0 0 1 12 4 Tm 14 TL /F1 10 Tf 0 0 0 rg (Account & Sign-in \(questions 1 to 9\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 656.8661 cm
+q
+BT 1 0 0 1 12 4 Tm 14 TL /F1 10 Tf 0 0 0 rg (Products & Stock \(questions 10 to 17\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 642.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (Cart \(questions 18 to 23\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 628.8661 cm
+q
+BT 1 0 0 1 12 4 Tm 14 TL /F1 10 Tf 0 0 0 rg (Checkout & Payment \(questions 24 to 31\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 614.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (Orders \(questions 32 to 36\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 600.8661 cm
+q
+BT 1 0 0 1 12 4 Tm 14 TL /F1 10 Tf 0 0 0 rg (Shipping & Delivery \(questions 37 to 41\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 586.8661 cm
+q
+BT 1 0 0 1 12 4 Tm 14 TL /F1 10 Tf 0 0 0 rg (Returns, Refunds & Warranty \(questions 42 to 47\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 572.8661 cm
+q
+BT 1 0 0 1 12 4 Tm 14 TL /F1 10 Tf 0 0 0 rg (Privacy, Security & Support \(questions 48 to 51\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 540.8661 cm
+q
+BT 1 0 0 1 0 4 Tm 18 TL /F2 14 Tf .117647 .301961 .54902 rg (Account & Sign-in) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 520.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (1. Do I need an account to shop?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 491.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL (You can browse products and add items to your cart without an account. You need to sign in, or create a) Tj T* (free account, before you can check out and view your order history.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 471.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (2. How do I create an account?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 442.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL (Select Sign up, then enter your name, email address and a password. Your account is created straight) Tj T* (away and you are signed in.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 422.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (3. What are the password requirements?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 393.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL (Your password must be at least 8 characters long. We recommend a long, unique password that you do) Tj T* (not use on other websites.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 373.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (4. How do I sign in?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 358.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 3.5 Tm /F1 10 Tf 13.5 TL (Select Sign in and enter the email address and password you used when you signed up.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 338.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (5. I forgot my password. What should I do?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 309.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL (Contact customer support at support@playwright-app.example from the email address on your account,) Tj T* (and we will help you regain access. For your security, we will never ask you for your current password.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 289.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (6. Can I sign in with Google, Apple or Facebook?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 273.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 3.5 Tm /F1 10 Tf 13.5 TL (Not at the moment. Accounts use email address and password sign-in only.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 253.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (7. How do I sign out?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 224.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL (Select Sign out in the top navigation bar. We recommend signing out when you use a shared or public) Tj T* (computer.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 204.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (8. Can I change the email address on my account?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 189.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 3.5 Tm /F1 10 Tf 13.5 TL (Email addresses cannot be changed from the website yet. Contact customer support and we will help you.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 169.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (9. How do I delete my account?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 126.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 30.5 Tm /F1 10 Tf 13.5 TL (Email support@playwright-app.example from the email address on your account and ask for it to be) Tj T* (deleted. We will confirm by email within 5 business days. Your order records are kept as long as the law) Tj T* (requires.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 94.86614 cm
+q
+BT 1 0 0 1 0 4 Tm 18 TL /F2 14 Tf .117647 .301961 .54902 rg (Products & Stock) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+13 0 obj
+<<
+/Length 5623
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (Playwright App FAQ) Tj T* ET
+BT 1 0 0 1 518.9 28.34646 Tm (Page 2) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 770.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (10. What do you sell?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 741.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL (We sell consumer electronics in five categories: Audio \(headphones, earbuds, speakers\), Computing) Tj T* (\(keyboards, mice, monitors, storage\), Accessories \(chargers and cables\), Smart Home and Wearables.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 721.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (11. How do I find a product?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 692.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL (Browse the full catalog on the home page, filter it by category, or type a product name in the search box.) Tj T* (Select any product to see its full description, price, rating and stock.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 672.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (12. Are your products new and genuine?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 657.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 3.5 Tm /F1 10 Tf 13.5 TL (Yes. All products are brand new, in their original packaging, and come with the manufacturer's warranty.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 637.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (13. How do I know if a product is in stock?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 608.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL (Each product page shows how many units are currently in stock. Products that are out of stock cannot be) Tj T* (added to your cart.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 588.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (14. Will you restock an item that is sold out?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 559.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL (Most items are restocked regularly. Check the product page again later; stock levels on the website are) Tj T* (always up to date.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 539.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (15. Why can I not add more of an item to my cart?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 510.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL (You cannot add more units of an item than we have in stock. If you need a larger quantity for a business,) Tj T* (contact customer support.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 490.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (16. What do the product ratings mean?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 474.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 3.5 Tm /F1 10 Tf 13.5 TL (Each product has an average rating out of 5 stars, based on customer feedback.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 454.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (17. Do your products come with a warranty?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 425.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL (Yes. Every product comes with the manufacturer's warranty, which is at least 1 year. See the warranty) Tj T* (card in the box for the exact terms.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 393.8661 cm
+q
+.117647 .301961 .54902 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Cart) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 373.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (18. How do I add an item to my cart?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 344.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL (Open the product page, choose a quantity and select Add to cart. The cart icon in the navigation bar) Tj T* (shows how many items you have.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 324.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (19. How do I change quantities or remove items?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 309.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 3.5 Tm /F1 10 Tf 13.5 TL (Open your cart and use the quantity controls to change the amount, or select Remove to take an item out.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 289.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (20. Is my cart saved if I close the browser?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 260.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL (Yes. Your cart is saved in the browser you are using, so it is still there when you come back on the same) Tj T* (device and browser.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 240.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (21. Why is my cart empty on another device?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 211.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL (Your cart is saved in your browser, not on your account, so it does not move between devices or) Tj T* (browsers. Add the items again on the other device.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 191.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (22. Does adding an item to my cart reserve it?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 162.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL (No. Items are only reserved when you place your order. If an item sells out while it is in your cart, you will) Tj T* (be told at checkout.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 142.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (23. Why did the price in my cart change at checkout?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 113.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL (Prices are always taken from our catalog when you place your order. If a price changed after you added) Tj T* (the item to your cart, you pay the current price shown at checkout.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 81.36614 cm
+q
+BT 1 0 0 1 0 4 Tm 18 TL /F2 14 Tf .117647 .301961 .54902 rg (Checkout & Payment) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+14 0 obj
+<<
+/Length 5734
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (Playwright App FAQ) Tj T* ET
+BT 1 0 0 1 518.9 28.34646 Tm (Page 3) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 770.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (24. How do I place an order?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 741.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL (Open your cart and select Checkout. Sign in if you are asked to, check your items and total, then select) Tj T* (Place order. You will see a confirmation with your order number.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 721.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (25. Why was I asked to sign in at checkout?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 692.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL (You need an account to place an order so that we can link the order to you and show it in your order) Tj T* (history. After signing in or signing up you are taken back to checkout.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 672.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (26. What payment methods do you accept?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 643.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL (We accept Visa, Mastercard and American Express credit and debit cards, and PayPal. Your card is) Tj T* (charged when you place your order.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 623.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (27. Is it safe to pay on your website?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 594.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL (Yes. All pages are served over an encrypted HTTPS connection, and card details are handled by our) Tj T* (payment provider. We never store your full card number.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 574.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (28. My order failed with an "out of stock" message. What happened?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 545.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL -0.021031 Tw (Someone else bought the last units of an item while it was in your cart. Your order was not placed and you) Tj T* 0 Tw (were not charged. Reduce the quantity or remove the item, then try again.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 525.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (29. Do you charge sales tax?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 496.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL (Sales tax is added at checkout where required by law, based on your delivery address. The total you see) Tj T* (before placing your order includes any tax.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 476.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (30. Can I use a discount or promo code?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 461.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 3.5 Tm /F1 10 Tf 13.5 TL -0.024536 Tw (We do not offer promo codes at the moment. Any price reductions are shown directly on the product page.) Tj T* 0 Tw ET
+Q
+Q
+q
+1 0 0 1 57.02362 441.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (31. Can I buy a gift card?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 425.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 3.5 Tm /F1 10 Tf 13.5 TL (Gift cards are not available yet.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 393.8661 cm
+q
+.117647 .301961 .54902 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Orders) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 373.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (32. Where can I see my orders?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 344.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL (Sign in and open My Orders. It lists every order you have placed, newest first, with the date, items,) Tj T* (quantities, prices and total.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 324.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (33. Will I get an order confirmation?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 295.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL (Yes. A confirmation with your order number is shown as soon as your order is placed, and the order) Tj T* (appears in My Orders straight away.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 275.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (34. Can I change my order after placing it?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 246.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL -0.063228 Tw (Orders cannot be changed once placed. If your order has not shipped yet, contact customer support within) Tj T* 0 Tw (1 hour of ordering and we will try to cancel it so that you can place a new one.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 226.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (35. How do I cancel an order?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 197.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL (Contact customer support with your order number. Orders that have not shipped can be cancelled with a) Tj T* (full refund. Orders that have already shipped can be returned once they arrive.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 177.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (36. Why does my order history show a different price than the product page?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 148.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL (My Orders shows the price you paid at the time of purchase. Product prices may have changed since) Tj T* (then.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 116.8661 cm
+q
+BT 1 0 0 1 0 4 Tm 18 TL /F2 14 Tf .117647 .301961 .54902 rg (Shipping & Delivery) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 96.86614 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (37. Where do you deliver?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 67.86614 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL (We currently deliver to addresses within the United States, including Alaska and Hawaii. We do not ship) Tj T* (internationally or to PO boxes.) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+15 0 obj
+<<
+/Length 5382
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (Playwright App FAQ) Tj T* ET
+BT 1 0 0 1 518.9 28.34646 Tm (Page 4) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 770.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (38. How much does shipping cost?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 741.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL (Standard shipping is free on orders of $50 or more. Orders under $50 have a $5.99 standard shipping fee.) Tj T* (Express shipping costs $14.99 on any order.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 721.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (39. How long will delivery take?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 692.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL (Orders are shipped within 1 business day. Standard shipping takes 3 to 5 business days after dispatch) Tj T* (and express shipping takes 1 to 2 business days.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 672.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (40. How do I track my order?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 657.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 3.5 Tm /F1 10 Tf 13.5 TL (When your order ships we email you a tracking number and a link to the carrier's tracking page.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 637.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (41. What if my package is lost or arrives damaged?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 608.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL (Contact customer support within 7 days of the expected delivery date, with photos if the package is) Tj T* (damaged. We will send a replacement or give you a full refund.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 576.3661 cm
+q
+BT 1 0 0 1 0 4 Tm 18 TL /F2 14 Tf .117647 .301961 .54902 rg (Returns, Refunds & Warranty) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 556.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (42. What is your return policy?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 527.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL (You can return most items within 30 days of delivery for a full refund. Items must be in their original) Tj T* (packaging with all accessories included.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 507.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (43. How do I start a return?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 478.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL (Email support@playwright-app.example with your order number and the items you want to return. We will) Tj T* (send you a prepaid return label within 1 business day.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 458.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (44. Who pays for return shipping?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 429.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL (Return shipping is free for faulty or incorrect items. For other returns, $5.99 is deducted from your refund) Tj T* (to cover the return label.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 409.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (45. Are there items I cannot return?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 380.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL (Earbuds and in-ear headphones can only be returned if they are unopened or faulty, for hygiene reasons.) Tj T* (All other items can be returned within 30 days.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 360.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (46. How long does a refund take?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 331.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL (We issue your refund within 3 business days of receiving the return. It then takes 5 to 10 business days to) Tj T* (appear on your card or PayPal account.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 311.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (47. My product stopped working. What should I do?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 282.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL (Within 30 days of delivery, we will replace it or refund you. After 30 days, contact the manufacturer under) Tj T* (the product's warranty; customer support can help you with the details.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 250.3661 cm
+q
+BT 1 0 0 1 0 4 Tm 18 TL /F2 14 Tf .117647 .301961 .54902 rg (Privacy, Security & Support) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 230.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (48. How do you use my personal information?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 201.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL (We use your name, email address and order details only to run your account, process your orders and) Tj T* (provide customer support. We do not sell your personal information.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 181.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (49. Do you use cookies?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 152.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL -0.03535 Tw (We use a secure session cookie to keep you signed in, and your browser's local storage to keep your cart.) Tj T* 0 Tw (We do not use advertising cookies.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 132.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (50. How do I contact customer support?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 103.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL (Email support@playwright-app.example. We reply within 1 business day, Monday to Friday, 9:00 AM to) Tj T* (6:00 PM Eastern Time.) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+16 0 obj
+<<
+/Length 657
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (Playwright App FAQ) Tj T* ET
+BT 1 0 0 1 518.9 28.34646 Tm (Page 5) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 770.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (51. The website is slow to load. Is something wrong?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 741.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 10 Tf 13.5 TL (If the website has not been used for a while, the first page can take up to a minute to load while our server) Tj T* (starts up. After that it loads normally. If it still does not load, try again in a few minutes.) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+xref
+0 17
+0000000000 65535 f 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000526 00000 n 
+0000000731 00000 n 
+0000000936 00000 n 
+0000001141 00000 n 
+0000001346 00000 n 
+0000001415 00000 n 
+0000001702 00000 n 
+0000001786 00000 n 
+0000007162 00000 n 
+0000012837 00000 n 
+0000018623 00000 n 
+0000024057 00000 n 
+trailer
+<<
+/ID 
+[<762983621fb82f7e66ba88137343a1a1><762983621fb82f7e66ba88137343a1a1>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 10 0 R
+/Root 9 0 R
+/Size 17
+>>
+startxref
+24765
+%%EOF

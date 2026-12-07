@@ -1,6 +1,7 @@
 import { Route, Routes } from 'react-router-dom'
 import Navbar from './components/Navbar'
 import RequireAuth from './components/RequireAuth'
+import SupportChat from './components/SupportChat'
 import Cart from './pages/Cart'
 import Checkout from './pages/Checkout'
 import Home from './pages/Home'
@@ -13,6 +14,7 @@ function App() {
   return (
     <>
       <Navbar />
+      <SupportChat />
       <main>
         <Routes>
           <Route path="/" element={<Home />} />
